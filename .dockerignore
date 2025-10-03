@@ -1,0 +1,8 @@
+# .dockerignore - otimiza o build ignorando arquivos desnecessários
+.git
+.github
+*.md
+.gitignore
+infra/
+Dockerfile
+.dockerignore

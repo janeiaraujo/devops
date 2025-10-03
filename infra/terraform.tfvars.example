@@ -1,0 +1,13 @@
+# Arquivo de exemplo para variáveis Terraform
+# Copie para terraform.tfvars e configure com seus valores
+
+vpc_id = "vpc-xxxxxxxxx"
+
+subnet_ids = [
+  "subnet-xxxxxxxxx",  # Subnet pública AZ-1
+  "subnet-yyyyyyyyy"   # Subnet pública AZ-2
+]
+
+# Exemplo de valores para desenvolvimento:
+# vpc_id = "vpc-12345678"
+# subnet_ids = ["subnet-12345678", "subnet-87654321"]
